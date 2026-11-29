@@ -1,8 +1,0 @@
-EVERYTHING IS ALREADY RUN. You only paste and push. Do NOT run train/monitoring/predict again (it would change mlflow.db and the models).
-
-1. Wait for the PREVIOUS member in the order A -> B -> C -> D to say "pushed" (A first; C and D may go after A).
-2. git clone <repo> (or git pull), then: git config user.name "<your name>" ; git config user.email "<your github email>"
-3. Copy ALL files/folders from this zip into the repo root, keeping folders (merge, don't replace other folders). Do NOT copy this txt.
-4. git add -A ; git commit -m "<your part>" ; git pull --rebase ; git push      (use git push, not the GitHub web upload: models/ has files >25 MB)
-
-
