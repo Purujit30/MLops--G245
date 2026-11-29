@@ -5,6 +5,4 @@ EVERYTHING IS ALREADY RUN. You only paste and push. Do NOT run train/monitoring/
 3. Copy ALL files/folders from this zip into the repo root, keeping folders (merge, don't replace other folders). Do NOT copy this txt.
 4. git add -A ; git commit -m "<your part>" ; git pull --rebase ; git push      (use git push, not the GitHub web upload: models/ has files >25 MB)
 
-A only: first create the PUBLIC repo and add B, C, D as collaborators. Do NOT add train.csv / later.csv (they are DVC-tracked; train.csv.dvc and later.csv.dvc are included).
-A: README already has all 4 enrolment numbers. reports/findings.yaml is final (data + tracking + monitoring all filled).
 

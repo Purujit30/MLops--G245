@@ -1,0 +1,8 @@
+{
+  "experiment_name": "MP090-Cinema-Occupancy",
+  "best_run_id": "feb329e048f54777b21313d5df0530f3",
+  "registered_model_name": "MP090-Cinema-Occupancy",
+  "champion_version": 1,
+  "validation_mae": 4.647702958333323,
+  "data_sha256": "b90f808ed48a0e25aac85c2d2e7e243dd2958ea0dee1a1d55a88ef306b8800de"
+}
