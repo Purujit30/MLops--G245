@@ -1,0 +1,53 @@
+group_id: G245
+problem_id: MP090
+data_issues:
+  leaking_column:
+    present: true
+    column: tickets_scanned_pct
+  unit_mixup:
+    present: true
+    column: ticket_price_rs
+    group_value: Mall
+    factor: 100
+  sentinel_value:
+    present: false
+    column: null
+    value: null
+    count: null
+  duplicate_rows:
+    present: false
+    count: null
+  stuck_sensor:
+    present: false
+    column: null
+    start_date: null
+    end_date: null
+  target_typos:
+    present: true
+    count: 12
+  spelling_variants:
+    present: true
+    column: language
+    true_levels: 3
+tracking:
+  experiment_name: MP090-Cinema-Occupancy
+  best_run_id: feb329e048f54777b21313d5df0530f3
+  registered_model_name: MP090-Cinema-Occupancy
+  champion_version: 2
+monitoring:
+  psi:
+    ticket_price_rs: 0.05672082139123464
+    days_since_release: 0.039833263753347836
+    star_rating: 0.04113000878142122
+    show_hour: 0.0443247244497163
+    screen_seats: 0.03952834507502186
+    distance_to_metro_km: 5.747869730177561
+  most_drifted_feature: distance_to_metro_km
+  mae_by_group:
+    City Centre: 19.897769447956176
+    Highway: 14.492210688405798
+    Mall: 13.910250541431262
+  worst_served_group: City Centre
+  mae_v1_on_check: 16.28765275132275
+  mae_v2_on_check: 7.779895677248685
+  decision: promote

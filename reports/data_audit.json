@@ -1,0 +1,14 @@
+{
+  "train_rows": 1000,
+  "later_rows": 300,
+  "holdout_rows": 250,
+  "leaking_column": "tickets_scanned_pct",
+  "leakage_evidence": "abs correlation with occupancy_pct is approximately 0.9989 after excluding the 12 10x target typos; all 988 normal target rows differ by less than 2.8 percentage points",
+  "unit_mixup": {"column": "ticket_price_rs", "group_value": "Mall", "factor": 100, "affected_rows": 382},
+  "duplicate_extra_rows": 0,
+  "target_typos_rows_over_100": 12,
+  "spelling_variants_column": "language",
+  "spelling_variants_clean_levels": ["english", "hindi", "regional"],
+  "sentinel_value": false,
+  "stuck_sensor": false
+}
